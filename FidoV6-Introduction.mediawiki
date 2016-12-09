@@ -1,0 +1,9 @@
+First of all, let me stress that FidoV6 has absolutely nothing whatsoever to do with the historical FidoNet except perhaps the rebellious nature of it.
+
+FidoV6 is yet another attempt (there has been spectacular failures before) to make a distributed social network, but a social network with a twist, the twist being a thorough emphasis on privacy (to a degree where we should perhaps label it a 'distributed anti-social network').
+
+For now some basic bullets:
+
+* Everybody can run their own node
+* Setting up a new node does not require any central approval
+: In order to add a new node to the "network" the new node's public certificate needs to be signed by the owner of an existing node
