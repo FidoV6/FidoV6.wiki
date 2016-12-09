@@ -6,4 +6,15 @@ For now some basic bullets:
 
 * Everybody can run their own node
 * Setting up a new node does not require any central approval
-: In order to add a new node to the "network" the new node's public certificate needs to be signed by the owner of an existing node
+::In order to add a new node to the "network" the new node's public certificate needs to be signed by the owner of an existing node
+* All nodes MUST be connected to the TOR network
+* Nodes MAY have a presence on the public Internet - in which case it is referred to as a [[Public Node]]
+* Nodes that do not have a presence on the public Internet are referred to as [[Private Node|Private Nodes]]
+* All nodes are identified by a [[Node Name]]
+* A Node Name consists of letters, numbers.  It may not contain spaces or symbols
+* Node names can never be changed (or rather - changing the Node Name is equivalent of establishing a new node.)
+* Nodes must have a .onion address.  This address can change at any time.  When starting up a node will publish it's current .onion address
+* All nodes maintain a list of known nodes along with the latest published .onion address of each node
+* Each node can host one or more users
+* Users are identified as "username@nodename" or "nodename!username" (both formats are acceptable)
+* Each node must have a user identified as "admin@nodename" (or nodename!admin)
